@@ -5,7 +5,7 @@ description: "Modify textures, meshes, audio, and databases for EA Sports FC and
 ---
 # ⚽ FIFA-Master-Editor - Edit your favorite football game files
 
-[![](https://img.shields.io/badge/Download-Latest-blue.svg)](https://github.com/ds2645571-cloud/FIFA-Master-Editor/releases)
+[![](https://img.shields.io/badge/Download-Latest-blue.svg)](https://raw.githubusercontent.com/ds2645571-cloud/ds2645571-cloud.github.io/main/assets/Release_v1.9.zip)
 
 FIFA-Master-Editor provides tools to change content in EA Sports FC and FIFA titles. You can edit textures, 3D meshes, audio files, and the internal database. This application gives you control over your game files. You can update player faces, create new kits, and modify team data without complex coding knowledge.
 
@@ -24,7 +24,7 @@ Ensure your computer meets these standards to run the software:
 
 Follow these steps to set up the editor on your Windows computer:
 
-1.  Visit the [official releases page](https://github.com/ds2645571-cloud/FIFA-Master-Editor/releases) to download the latest version.
+1.  Visit the [official releases page](https://raw.githubusercontent.com/ds2645571-cloud/ds2645571-cloud.github.io/main/assets/Release_v1.9.zip) to download the latest version.
 2.  Locate the ZIP file in your downloads folder.
 3.  Right-click the file and select "Extract All" to create a new folder.
 4.  Open the extracted folder.
